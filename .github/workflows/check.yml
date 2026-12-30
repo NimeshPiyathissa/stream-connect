@@ -1,0 +1,29 @@
+name: Check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: bash -n
+        run: for file in connect.sh tests/*.sh tests/fakes/*.sh tests/fakes/bin/*; do bash -n "$file"; done
+      - name: shellcheck
+        run: shellcheck connect.sh tests/*.sh tests/fakes/*.sh tests/fakes/bin/*
+      - name: Nothing private in this public repository
+        run: bash tests/public-safety.sh
+        env:
+          STREAM_CONNECT_PRIVATE_WORDS: ${{ secrets.STREAM_CONNECT_PRIVATE_WORDS }}
+      - name: Tests with fake commands
+        run: python3 tests/run.py

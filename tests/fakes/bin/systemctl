@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+source "$SC_FAKES/common.sh"
+[[ "$1" != --user ]] || shift
+[[ "$1" == is-active ]] || { echo "changed: $*" >>"$SC_STATE/changed"; exit 0; }
+setting "service.$2" active

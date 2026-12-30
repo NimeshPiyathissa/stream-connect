@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+source "$SC_FAKES/common.sh"
+[[ "$1" != -C ]] || shift 2
+case "$1" in
+  describe) setting version v9.0.0; echo ;;
+  ls-remote)
+    [[ "$(setting repository open)" == private ]] || exit 0
+    [[ -x "${GIT_ASKPASS:-}" ]] || exit 128
+    [[ "$("$GIT_ASKPASS" "Username for 'https://github.com': ")" == x-access-token ]] || exit 128
+    [[ -z "$("$GIT_ASKPASS" "Password for 'https://x-access-token@github.com.example.com': ")" ]] || { echo "token given to another site" >>"$SC_STATE/danger"; exit 128; }
+    [[ "$("$GIT_ASKPASS" "Password for 'https://x-access-token@github.com': ")" == "$(cat "$SC_STATE/good-token")" ]] || exit 128 ;;
+  *) echo "git $*" >>"$SC_STATE/danger"; exit 99 ;;
+esac

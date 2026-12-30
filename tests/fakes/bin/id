@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+source "$SC_FAKES/common.sh"
+if [[ "$*" == "-u" ]]; then setting uid 0; else echo 1001; fi

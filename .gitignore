@@ -1,0 +1,7 @@
+# Never in this public repository
+.env*
+*.pem
+*.key
+*.token
+tests/private-words.txt
+__pycache__/

@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+source "$SC_FAKES/common.sh"
+url="" out=/dev/stdout auth="" resolve=no limit=no
+while (( $# )); do
+  case "$1" in
+    -K) auth="$(cat)"; shift ;;
+    -o) out="$2"; shift ;;
+    --max-time) limit=yes; shift ;;
+    --resolve) resolve=yes; shift ;;
+    -H|-w|--proto|--proto-redir|--connect-timeout|--max-redirs) shift ;;
+    -*) ;;
+    *) url="$1" ;;
+  esac
+  shift
+done
+[[ "$url" == https://* && "$limit" == yes ]] || { echo "not https, or no time limit: $url" >>"$SC_STATE/danger"; exit 99; }
+case "$url" in
+  https://api.github.com/repos/*/contents/setup.sh\?ref=*)
+    code="$(setting github "")"
+    if [[ -z "$code" ]]; then
+      if [[ "$auth" == "header = \"Authorization: Bearer $(cat "$SC_STATE/good-token")\"" ]]; then code=200; else code=401; fi
+    fi
+    if [[ "$code" == 200 ]]; then cat "$SC_FAKES/setup.sh" >"$out"; else echo '{"message":"no"}' >"$out"; fi
+    printf '%s' "$code"
+    [[ "$code" != 000 ]] || exit 6 ;;
+  https://api.github.com/repos/*) setting github-repository 404 ;;
+  https://stream.example.com/health)
+    n=$(( $(setting https-tries 0) + 1 )); printf '%s' "$n" >"$SC_STATE/https-tries"
+    case "$(setting https public)" in
+      public) exit 0 ;;
+      local) [[ "$resolve" == yes ]] || exit 28 ;;
+      soon) (( n >= 3 )) || exit 7 ;;
+      *) exit 7 ;;
+    esac ;;
+  *) echo "unknown address: $url" >>"$SC_STATE/danger"; exit 99 ;;
+esac

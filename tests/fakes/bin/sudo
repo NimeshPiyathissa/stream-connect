@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# sudo -u USER [NAME=VALUE...] COMMAND...
+source "$SC_FAKES/common.sh"
+[[ "$1" == -u ]] || exit 97
+shift 2
+while [[ "$1" == *=* ]]; do export "${1?}"; shift; done
+exec "$@"
