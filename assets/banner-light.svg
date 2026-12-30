@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3&#46;org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="t">
+<title id="t">stream-connect. One command. One key. Connected.</title>
+<style>.n{font:700 66px -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;letter-spacing:-1.5px;fill:#0a1733}.t{font:500 28px -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#4a5b7d}.p{stroke-dasharray:46 354;stroke-dashoffset:46;opacity:0}@media (prefers-reduced-motion:no-preference){.p{opacity:1;animation:p 6s cubic-bezier(.45,0,.55,1) infinite}}@keyframes p{0%{stroke-dashoffset:46}70%,100%{stroke-dashoffset:-300}}</style>
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e9f0ff"/></linearGradient>
+<radialGradient id="g"><stop stop-color="#1260f5" stop-opacity=".20"/><stop offset="1" stop-color="#1260f5" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="759" height="329" rx="18" fill="url(#b)" stroke="#c8d5ee"/>
+<ellipse cx="380" cy="104" rx="330" ry="98" fill="url(#g)"/>
+<path d="M232 104H528" stroke="#1260f5" stroke-width="14" stroke-opacity="0.1" stroke-linecap="round" fill="none"/>
+<path d="M232 104H528" stroke="#1260f5" stroke-width="7" stroke-opacity="0.22" stroke-linecap="round" fill="none"/>
+<path d="M232 104H528" stroke="#1260f5" stroke-width="3" stroke-opacity="1" stroke-linecap="round" fill="none"/>
+<path class="p" d="M232 104H528" stroke="#8fb9ff" stroke-width="3" stroke-linecap="round" fill="none"/>
+<g fill="#ffffff" stroke="#c8d5ee" stroke-width="2">
+<rect x="104" y="53" width="128" height="30" rx="7"/>
+<rect x="104" y="89" width="128" height="30" rx="7"/>
+<rect x="104" y="125" width="128" height="30" rx="7"/>
+</g>
+<circle cx="123" cy="68" r="4.5" fill="#1260f5"/><path d="M142 68h44" stroke="#c3d0ea" stroke-width="5" stroke-linecap="round"/>
+<circle cx="123" cy="104" r="4.5" fill="#1260f5"/><path d="M142 104h30" stroke="#c3d0ea" stroke-width="5" stroke-linecap="round"/>
+<circle cx="123" cy="140" r="4.5" fill="#1260f5"/><path d="M142 140h52" stroke="#c3d0ea" stroke-width="5" stroke-linecap="round"/>
+<rect x="528" y="53" width="128" height="102" rx="11" fill="#ffffff" stroke="#c8d5ee" stroke-width="2"/>
+<path d="M528 77h128" stroke="#c8d5ee" stroke-width="2"/>
+<circle cx="544" cy="65" r="3.2" fill="#c3d0ea"/>
+<circle cx="556" cy="65" r="3.2" fill="#c3d0ea"/>
+<circle cx="568" cy="65" r="3.2" fill="#c3d0ea"/>
+<circle cx="592" cy="116" r="21" fill="#1260f5"/>
+<path d="M582 117l7 7 13-14" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="232" cy="104" r="5" fill="#1260f5"/><circle cx="528" cy="104" r="5" fill="#1260f5"/>
+<circle cx="380" cy="104" r="27" fill="#ffffff" stroke="#1260f5" stroke-width="2"/>
+<path d="M377 104h17v7M387 104v5" stroke="#1260f5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="370.5" cy="104" r="6.5" stroke="#1260f5" stroke-width="3.4" fill="none"/>
+<text class="n" x="380" y="238" text-anchor="middle">stream<tspan fill="#1260f5">-</tspan>connect</text>
+<text class="t" x="380" y="287" text-anchor="middle">One command. One key. Connected.</text>
+</svg>
