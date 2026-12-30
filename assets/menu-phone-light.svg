@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3&#46;org/2000/svg" width="380" height="442" viewBox="0 0 380 442" role="img" aria-labelledby="t">
+<title id="t">The menu of stream-connect</title>
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#0a1733}.m{fill:#4a5b7d}.a{fill:#1260f5}.b{font-weight:700}.k{fill:#1260f5;font-weight:700}.d{fill:#b9c7e3}.c{fill:#1260f5}</style>
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e9f0ff"/></linearGradient></defs>
+<rect x=".5" y=".5" width="379" height="441" rx="12" fill="url(#b)" stroke="#c8d5ee"/>
+<path d="M.5 36V12.5A11.5 11.5 0 0 1 12 .5H368A11.5 11.5 0 0 1 379.5 12V36z" fill="#eef3fd" stroke="#c8d5ee"/>
+<circle cx="18" cy="18" r="5" fill="#b9c7e3"/>
+<circle cx="35" cy="18" r="5" fill="#b9c7e3"/>
+<circle cx="52" cy="18" r="5" fill="#b9c7e3"/>
+<text class="b" x="17.0" y="71.2" textLength="117.6" lengthAdjust="spacingAndGlyphs">Stream Connect</text>
+<text class="m" x="17.0" y="94.2" textLength="117.6" lengthAdjust="spacingAndGlyphs">==============</text>
+<text class="a" x="25.4" y="117.2" textLength="16.8" lengthAdjust="spacingAndGlyphs">1)</text>
+<text class="b" x="50.6" y="117.2" textLength="159.6" lengthAdjust="spacingAndGlyphs">Install and connect</text>
+<text class="m" x="50.6" y="140.2" textLength="294.0" lengthAdjust="spacingAndGlyphs">empty server: install the platform,</text>
+<text class="m" x="50.6" y="163.2" textLength="142.8" lengthAdjust="spacingAndGlyphs">then make the key</text>
+<text class="a" x="25.4" y="186.2" textLength="16.8" lengthAdjust="spacingAndGlyphs">2)</text>
+<text class="b" x="50.6" y="186.2" textLength="100.8" lengthAdjust="spacingAndGlyphs">Connect only</text>
+<text class="m" x="50.6" y="209.2" textLength="285.6" lengthAdjust="spacingAndGlyphs">the platform is already installed:</text>
+<text class="m" x="50.6" y="232.2" textLength="100.8" lengthAdjust="spacingAndGlyphs">make the key</text>
+<text class="a" x="25.4" y="255.2" textLength="16.8" lengthAdjust="spacingAndGlyphs">3)</text>
+<text class="b" x="50.6" y="255.2" textLength="58.8" lengthAdjust="spacingAndGlyphs">New key</text>
+<text class="m" x="50.6" y="278.2" textLength="268.8" lengthAdjust="spacingAndGlyphs">the last key expired or was lost</text>
+<text class="a" x="25.4" y="301.2" textLength="16.8" lengthAdjust="spacingAndGlyphs">4)</text>
+<text class="b" x="50.6" y="301.2" textLength="42.0" lengthAdjust="spacingAndGlyphs">Check</text>
+<text class="m" x="50.6" y="324.2" textLength="268.8" lengthAdjust="spacingAndGlyphs">show what works; changes nothing</text>
+<text class="a" x="25.4" y="347.2" textLength="16.8" lengthAdjust="spacingAndGlyphs">5)</text>
+<text class="b" x="50.6" y="347.2" textLength="33.6" lengthAdjust="spacingAndGlyphs">Help</text>
+<text class="a" x="25.4" y="370.2" textLength="16.8" lengthAdjust="spacingAndGlyphs">0)</text>
+<text class="b" x="50.6" y="370.2" textLength="33.6" lengthAdjust="spacingAndGlyphs">Exit</text>
+<text class="i" x="25.4" y="416.2" textLength="100.8" lengthAdjust="spacingAndGlyphs">Your choice:</text>
+<rect class="c" x="134.6" y="404.7" width="8.4" height="14.7"/>
+</svg>
